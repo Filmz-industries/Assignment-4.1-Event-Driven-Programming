@@ -1,0 +1,77 @@
+body
+{
+   background-image: url("https://iso.500px.com/wp-content/uploads/2016/05/stock-photo-151950291-1500x1000.jpg");
+   background-repeat:repeat-x;
+   background-repeat:repeat-y;
+    /* background-image: radial-gradient(grey, blue);
+    background-image: linear-gradient(green,blue);
+    background-color: cornflowerblue;
+*/
+}
+nav
+{
+background-color:rgb(0, 132, 255);
+color:rgb(0, 0, 0);
+border: 2px solid black;
+width: 100%;
+height: 200px;
+}
+footer
+{
+    background-color: green;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    font-weight: bolder;
+    text-decoration:underline;
+    text-decoration-color: red;
+
+    border: 2px solid blue;
+    /* using just border radius has it affect all around though i can see the usfulness of having all sides done for more fine editing*/
+    /*border-radius: 50px 50px;*/
+    border-bottom-left-radius: 50px 50px;
+    border-bottom-right-radius: 50px 50px;
+    border-top-left-radius: 50px 50px;
+    border-top-right-radius: 50px 50px;
+    margin-top: 200px;
+    text-align: center;
+}
+button
+{
+    background-color: rgb(149, 247, 30);
+    border-color: rgb(255, 101, 129);
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+    border-style: dashed;
+    cursor: crosshair;
+}
+
+h3
+{
+    text-align:right;
+}
+
+nav ul
+{
+    background: rgb(24, 249, 92);
+    margin-right: 20px;
+
+}
+
+nav ul li
+{
+    color:rgb(146, 35, 250);
+    font-size:medium;
+    text-transform: uppercase;
+}
+
+div
+{
+    background-color: rgb(248, 208, 208);
+}
+
+#button2
+{
+    background-color: rgb(154, 55, 245);
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src ="form.js"></script>
+    <title>forms</title>
+</head>
+<body>
+    <h1>Welcome Game nignt!</h1>
+    <br> <br> <br> <br>
+
+    <form id = "gameSubmit" onsubmit="return false">
+        Event Name: <input type = "text" id = "eventName" required minlength="2" maxlength="20"/><br>
+        # of People:<input type="number" id = "numPeople" required/><br>
+        Secret Code: <input type="password" id = "PW" required minlength="4"/><br>
+        email: <input type="email" id="email" required/><br>
+        When <input type="datetime" id="date" required/><br>
+
+        <button type="submit" id = "submitBTN" onclick="checkInput()">submit</button>
+    </form>
+    <div id = "results">results</div>
+
+<form id="patterns" onsubmit="return false">
+    Username: (len 4-8, 1c) <input type="text" id="Username" pattern = "[a-z]{4,8}" title = Len 4-8 and lowercase"/>
+    Class Code (Ex CSC102) <input type="text" id="classCode" pattern="[A-Z]{3}[0-9]{3}"/>
+    Web Site (Ex https://)<input type="url" id="website" title = "include https:"/>
+    Favorite Color (uc or lc) <input type="text" id="color" pattern="[A-Za-z]{3,20}"/>
+    <button type="submit" id = "submitBTN" onclick="checkPatterns()">patterns submit</button> 
+</form>
+</body>
+</html>
